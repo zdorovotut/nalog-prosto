@@ -1,0 +1,17 @@
+/* №70: contact chooser; desktop header unchanged. */
+.contact70-toggle{display:none}
+#contact70-panel{position:fixed;inset:auto;margin:0;padding:12px;gap:12px;border:1px solid var(--цвет-кромка);border-radius:16px;background:var(--цвет-фон);box-shadow:0 6px 0 var(--цвет-кромка),0 12px 30px var(--цвет-тень);overflow:visible}
+#contact70-panel:popover-open{display:flex}
+#contact70-panel a{display:flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;border-radius:12px;overflow:hidden;box-shadow:0 5px 12px #2f5e5030}
+#contact70-panel svg{width:26px;height:26px;fill:currentColor}#contact70-panel img{width:44px;height:44px}
+#contact70-panel .telegram{background:#2aabee;color:white}#contact70-panel .whatsapp{background:#25d366;color:white}
+#contact70-panel a:focus-visible,.contact70-toggle:focus-visible{outline:2px solid var(--цвет-акцент);outline-offset:4px}
+@media(max-width:600px){
+.h29-header-inner{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;grid-template-rows:1fr 1fr;column-gap:8px;row-gap:0;padding:10px 0;box-sizing:border-box}
+.h29-brand{grid-area:1/2;align-self:end;justify-self:center;font-size:clamp(14px,3.8vw,15px);letter-spacing:-.3px;line-height:1.35}
+.h29-trust{grid-area:2/2;align-self:start;justify-self:center;margin:0;font-size:11px;line-height:1.4}
+.h29-trust>svg{display:none}
+.contact70-toggle{grid-area:1/3/3/4;display:flex;align-items:center;justify-content:center;width:44px;height:42px;padding:10px;border:1px solid var(--цвет-акцент);border-radius:12px;background:linear-gradient(150deg,var(--цвет-акцент-светлый,var(--цвет-акцент)),var(--цвет-акцент));color:var(--цвет-на-акценте);box-shadow:0 3px 0 var(--цвет-кромка),0 7px 10px var(--цвет-тень);cursor:pointer}
+.contact70-toggle svg{width:24px;height:24px;flex:none}
+.h29-menu-toggle{grid-area:1/1/3/2;width:44px;height:42px;box-sizing:border-box}
+}

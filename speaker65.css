@@ -1,0 +1,74 @@
+#экран-08{position:relative;isolation:isolate;padding:50px 0 60px;background:var(--цвет-подложка);color:var(--цвет-текст)}
+#экран-08 .p65-scene{position:absolute;inset:0;z-index:-1;background:url('img/speaker65/meeting.webp') center/cover no-repeat;opacity:.72;mask-image:linear-gradient(to bottom,transparent,#000 13%,#000 85%,transparent);pointer-events:none}
+#экран-08 .p65-scene::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--цвет-подложка),transparent 16%,transparent 84%,var(--цвет-подложка))}
+#экран-08 .p65-wrap{width:min(1200px,calc(100% - 80px));margin:auto}
+#экран-08 .p65-kicker{display:flex;align-items:center;gap:14px;margin:0 0 14px;color:var(--цвет-акцент);font-size:14px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+#экран-08 .p65-kicker::before{content:'';width:38px;height:1px;background:var(--цвет-тёплый)}
+#экран-08 h2{margin:0 0 30px;color:var(--цвет-акцент);font-size:clamp(32px,3vw,44px);line-height:1.16;font-weight:500;letter-spacing:-.035em}
+#экран-08 .p65-spread{display:grid;grid-template-columns:.82fr 1.18fr;gap:55px;align-items:center}
+#экран-08 .p65-portrait{min-width:0;max-width:410px;width:100%;margin:auto}
+#экран-08 .p65-photo{margin:0;padding:12px;border:1px solid var(--цвет-блик);border-radius:18px;background:var(--цвет-фон);box-shadow:0 5px 0 var(--цвет-кромка),0 18px 34px var(--цвет-тень);transform:rotate(-1deg)}
+#экран-08 .p65-crop{position:relative;overflow:hidden;aspect-ratio:1/1;border-radius:10px}
+#экран-08 .p65-crop img{position:absolute;left:-242%;top:-31%;width:380%;max-width:none;height:auto;aspect-ratio:2400/1625}
+#экран-08 .p65-quote{margin:23px 4px 0;padding:0;border:0;background:none;color:var(--цвет-акцент);box-shadow:none;text-align:center}
+#экран-08 .p65-quote p{margin:0;font:500 32px/1.1 var(--шрифт-рукописный)}
+#экран-08 .h43-flourish{display:block;width:140px;height:14px;margin:6px 12px 0 auto;color:var(--цвет-тёплый)}
+#экран-08 .p65-offers{display:grid;gap:21px}
+#экран-08 .p65-offer{padding:23px 29px 25px;border:1px solid var(--цвет-блик);border-radius:22px;background:linear-gradient(125deg,var(--цвет-блик),var(--цвет-фон-карточки));box-shadow:0 4px 0 color-mix(in srgb,var(--цвет-кромка) 65%,var(--цвет-фон)),0 12px 24px var(--цвет-тень)}
+#экран-08 .p65-offer .p65-audience{margin:0 0 9px;color:var(--цвет-акцент);font-size:14px;line-height:1.5;font-weight:500}
+#экран-08 .p65-offer h3{margin:0 0 12px;color:var(--цвет-акцент);font-size:24px;line-height:1.25;font-weight:600;letter-spacing:-.02em}
+#экран-08 .p65-offer p{margin:0 0 10px;font-size:16px;line-height:1.55}
+#экран-08 .p65-button{display:inline-flex;align-items:center;justify-content:center;gap:18px;max-width:100%;min-height:44px;margin:5px 0 0;padding:11px 20px;border:1px solid var(--цвет-акцент);border-radius:12px;background:linear-gradient(150deg,var(--цвет-акцент-светлый,var(--цвет-акцент)),var(--цвет-акцент));color:var(--цвет-на-акценте);font:500 15px/1.4 inherit;font-family:inherit;font-size:15px;line-height:1.4;text-decoration:none;box-shadow:0 3px 0 color-mix(in srgb,var(--цвет-акцент) 72%,black),0 7px 12px var(--цвет-тень);cursor:pointer}
+#экран-08 .p65-button svg{width:20px;height:20px;flex-shrink:0}
+#экран-08 .p65-button:focus-visible,#speaker65-dialog :is(a,button):focus-visible{outline:2px solid var(--цвет-акцент);outline-offset:4px}
+#speaker65-dialog{width:min(1060px,calc(100% - 40px));max-width:none;max-height:calc(100dvh - 40px);padding:0;color:var(--цвет-текст)}
+#speaker65-dialog .np-dialog__frame{max-height:calc(100dvh - 42px)}
+#speaker65-dialog .np-dialog__header{flex-shrink:0}
+#speaker65-dialog .np-dialog__body{padding:24px 32px 30px;overflow:auto;overscroll-behavior:contain}
+#speaker65-dialog .np-dialog__title{font-size:28px;line-height:1.25}
+#speaker65-dialog p{font-size:16px;line-height:1.65;margin:0 0 13px}
+#speaker65-dialog h3{color:var(--цвет-акцент);font-size:23px;font-weight:600;line-height:1.3;margin:0 0 18px;letter-spacing:-.02em}
+#speaker65-dialog .s65-block{margin-top:30px;padding-top:27px;border-top:1px solid var(--цвет-кромка)}
+#speaker65-dialog .s65-topics{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:17px 30px}
+#speaker65-dialog .s65-topics li{position:relative;padding-left:28px;font-size:16px;line-height:1.6}
+#speaker65-dialog .s65-topics li::before{content:'✓';position:absolute;left:0;top:0;color:var(--цвет-акцент);font-weight:600}
+#speaker65-dialog .s65-formats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+#speaker65-dialog .s65-format{padding:17px 14px;border:1px solid var(--цвет-кромка);border-radius:14px;background:var(--цвет-фон);display:flex;flex-direction:column;align-items:flex-start;gap:8px;font-size:15px;line-height:1.5;color:var(--цвет-акцент)}
+#speaker65-dialog .s65-format svg{width:25px;height:25px;flex-shrink:0}
+#speaker65-dialog .s65-format b{font-weight:600}
+#speaker65-dialog .s65-format span{color:var(--цвет-текст)}
+#speaker65-dialog .s65-stats{display:flex;gap:60px;margin-bottom:24px}
+#speaker65-dialog .s65-stats p{margin:0}
+#speaker65-dialog .s65-stats strong{display:block;font-size:36px;font-weight:500;line-height:1.2;color:var(--цвет-акцент)}
+#speaker65-dialog .s65-experience{display:grid;grid-template-columns:280px 1fr;gap:28px;align-items:center}
+#speaker65-dialog .s65-experience figure{margin:0;padding:7px;background:var(--цвет-фон);border-radius:14px;box-shadow:0 8px 18px var(--цвет-тень)}
+#speaker65-dialog .s65-experience img{display:block;width:100%;height:auto;aspect-ratio:auto;border-radius:9px}
+#speaker65-dialog .s65-cities{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:10px 24px;padding:8px 20px 17px;color:var(--цвет-акцент)}
+#speaker65-dialog .s65-cities span{font-size:21px;line-height:1.4}
+#speaker65-dialog .s65-cities span:nth-child(3n+1){font-size:28px;font-weight:500}
+#speaker65-dialog .s65-cities span:nth-child(4n){color:var(--цвет-текст-тихий)}
+#speaker65-dialog .s65-cities span::before{content:'·';color:var(--цвет-тёплый);margin-right:12px}
+#speaker65-dialog .s65-other{text-align:center;color:var(--цвет-текст-тихий)}
+#speaker65-dialog .s65-video{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+#speaker65-dialog .s65-video figure{position:relative;margin:0;overflow:hidden;border-radius:12px}
+#speaker65-dialog .s65-video img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;display:block}
+#speaker65-dialog .s65-duration{position:absolute;bottom:10px;right:10px;padding:3px 8px;border-radius:5px;background:var(--цвет-акцент);color:var(--цвет-фон);font-size:14px}
+#speaker65-dialog .s65-video h4{font-size:20px;line-height:1.45;color:var(--цвет-акцент);margin:0 0 20px;font-weight:600}
+#speaker65-dialog .s65-platforms{display:flex;gap:12px;flex-wrap:wrap}
+#speaker65-dialog .m61-platform{display:grid;place-items:center;width:44px;height:44px;min-height:44px;flex:0 0 44px;position:relative;border:1px solid var(--цвет-блик);border-bottom:2px solid var(--цвет-кромка);border-radius:var(--радиус-малый);background:linear-gradient(135deg,var(--цвет-блик),var(--цвет-фон));box-shadow:var(--тень-чип)}
+#speaker65-dialog .m61-platform:hover{background:var(--цвет-фон-2);transform:translateY(-1px)}
+#speaker65-dialog .m61-platform img{width:25px;height:25px;object-fit:contain}
+#speaker65-dialog .s65-subtitle{color:var(--цвет-текст-тихий);margin-top:-11px}
+#speaker65-dialog .s65-contact{display:flex;align-items:center;justify-content:space-between;gap:22px}
+#speaker65-dialog .s65-contact>p{max-width:300px;color:var(--цвет-акцент);font-size:21px;line-height:1.4;margin:0}
+#speaker65-dialog .s65-contact-right{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+#speaker65-dialog .s65-channels{display:flex;gap:15px}
+#speaker65-dialog .s65-channels a{display:flex;align-items:center;justify-content:center;width:48px;height:48px;padding:8px;border-radius:50%;box-shadow:0 4px 10px var(--цвет-тень);background:var(--цвет-фон)}
+#speaker65-dialog .s65-channels :is(img,svg){width:30px;height:30px;max-width:100%;display:block}
+#speaker65-dialog .s65-channels .telegram{color:#229ED9}#speaker65-dialog .s65-channels .whatsapp{color:#25D366}
+#speaker65-dialog .s65-phone{display:flex;align-items:center;gap:10px;padding:5px;background:none;border:0;min-height:44px;font:500 20px/1.4 inherit;font-family:inherit;font-size:20px;color:var(--цвет-акцент);cursor:pointer}
+#speaker65-dialog .s65-phone svg{width:22px;height:22px;stroke:currentColor}
+#speaker65-dialog .s65-status{display:block;min-height:22px;font-size:14px;color:var(--цвет-акцент);max-width:100%;text-align:right}
+@media(max-width:1100px){#экран-08 .p65-spread{gap:35px;grid-template-columns:.75fr 1.25fr}#экран-08 .p65-offer{padding:22px 24px}#экран-08 .p65-quote p{font-size:30px}#speaker65-dialog .s65-formats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){#экран-08{padding:42px 0 50px}#экран-08 .p65-wrap{width:calc(100% - 40px)}#экран-08 .p65-spread{grid-template-columns:1fr;gap:30px}#экран-08 .p65-portrait{max-width:350px}#экран-08 .p65-offers{gap:23px}#экран-08 .p65-scene{background-position:66% center;opacity:.45}#speaker65-dialog .s65-experience{grid-template-columns:220px 1fr;gap:20px}#speaker65-dialog .s65-contact{align-items:flex-start}}
+@media(max-width:600px){#экран-08 .p65-wrap{width:calc(100% - 32px)}#экран-08 .p65-kicker{font-size:13px;letter-spacing:.075em;gap:10px}#экран-08 .p65-kicker::before{width:24px}#экран-08 h2{font-size:33px;margin-bottom:27px}#экран-08 .p65-portrait{max-width:310px}#экран-08 .p65-offer{padding:23px 21px}#экран-08 .p65-offer h3{font-size:23px}#экран-08 .p65-quote p{font-size:30px}#экран-08 .p65-button{padding-inline:15px;gap:12px}#speaker65-dialog{width:calc(100% - 16px);max-height:calc(100dvh - 16px)}#speaker65-dialog .np-dialog__frame{max-height:calc(100dvh - 18px)}#speaker65-dialog .np-dialog__header{padding:18px 16px;gap:10px;align-items:start}#speaker65-dialog .np-dialog__title{font-size:24px}#speaker65-dialog .np-dialog__body{padding:20px 18px 24px}#speaker65-dialog .s65-topics{grid-template-columns:1fr;gap:14px}#speaker65-dialog .s65-formats{grid-template-columns:1fr 1fr;gap:10px}#speaker65-dialog .s65-format{padding:14px 11px;font-size:14px}#speaker65-dialog .s65-experience,#speaker65-dialog .s65-video{grid-template-columns:1fr;gap:23px}#speaker65-dialog .s65-experience figure{max-width:300px;margin:auto}#speaker65-dialog .s65-stats{gap:26px}#speaker65-dialog .s65-stats strong{font-size:30px}#speaker65-dialog .s65-stats p{font-size:14px}#speaker65-dialog .s65-cities{gap:10px 15px;padding-inline:0}#speaker65-dialog .s65-cities span{font-size:18px}#speaker65-dialog .s65-cities span:nth-child(3n+1){font-size:23px}#speaker65-dialog .s65-contact{flex-direction:column;gap:16px}#speaker65-dialog .s65-contact-right{align-items:flex-start;width:100%}#speaker65-dialog .s65-status{text-align:left}#speaker65-dialog .s65-contact>p{font-size:22px}}

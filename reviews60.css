@@ -1,0 +1,7 @@
+/* №60: one shared top alignment rule; all other styling inherited from №59. */
+#экран-06 .r55-card:first-child{justify-content:flex-start;padding-top:55px;padding-bottom:24px}
+@media(max-width:1100px){#экран-06 .r55-card:first-child{padding-top:48px}}
+@media(max-width:700px){#экран-06 .r55-card:first-child{padding-top:25px;padding-bottom:28px}}
+
+#экран-06 .r58-front{width:444px;bottom:-76px}
+@media(min-width:1201px) and (max-width:1399px){#экран-06 .r58-front{width:382px;bottom:-70px}}

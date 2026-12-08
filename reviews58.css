@@ -1,0 +1,9 @@
+/* №58 changes placement only; card materials/type and all JS are retained. */
+#экран-06 .r55-note{width:min(1200px,calc(100% - 64px));padding:12px 0 28px;margin:0 auto;text-align:center}
+#экран-06 .r58-front{position:absolute;z-index:5;top:calc(100% - 119px);left:max(-115px,calc((1200px - min(100vw,1672px)) / 2));width:410px;height:auto;margin:0;padding:0;border:0;border-radius:0;box-shadow:none;background:none;overflow:visible;pointer-events:none;user-select:none}
+#экран-06 .r58-front img{display:block;width:100%;height:auto;max-width:none;aspect-ratio:auto;object-fit:contain;pointer-events:none}
+@media(max-width:1399px){#экран-06 .r58-front{width:350px;top:calc(100% - 95px)}}
+@media(max-width:1312px){#экран-06 .r58-front{left:-56px}}
+@media(max-width:1200px){#экран-06 .r58-front{display:none}}
+@media(max-width:700px){#экран-06 .r55-note{width:calc(100% - 40px);padding:12px 0 28px;text-align:center}#экран-06 .r57-scene img{bottom:0}#экран-06 .r57-scene:after{background:linear-gradient(180deg,var(--цвет-подложка),transparent calc(100% - 380px)),linear-gradient(0deg,var(--цвет-подложка),transparent 90px)}}
+@media(max-width:359px){#экран-06 .r57-scene img{bottom:0}}

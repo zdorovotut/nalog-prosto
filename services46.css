@@ -1,0 +1,115 @@
+#экран-05{position:relative;padding:28px 0 32px;background:var(--цвет-фон);color:var(--цвет-текст);scroll-margin-top:76px}
+#экран-05 *{box-sizing:border-box}
+#экран-05 .s47-nowrap{white-space:nowrap}
+#экран-05 .s46-wrap{width:min(1240px,calc(100% - 64px));margin:auto}
+#экран-05 .s46-heading{display:grid;grid-template-columns:.85fr 1.8fr;gap:36px;align-items:center;margin-bottom:22px;padding-bottom:19px;border-bottom:1px solid color-mix(in srgb,var(--цвет-акцент) 18%,transparent)}
+#экран-05 h2{font-size:var(--кегль-h2);line-height:1.15;letter-spacing:-.045em;font-weight:500;color:var(--цвет-акцент);margin:0}
+#экран-05 .s46-invitation{font-size:var(--кегль-текст);line-height:1.5}
+#экран-05 .s46-invitation p{font-size:inherit;line-height:inherit;margin:0 0 6px}
+#экран-05 .s46-invitation p:first-child{font-size:calc(var(--кегль-текст) + 1px);color:var(--цвет-акцент);font-weight:600}
+#экран-05 .s46-invitation p:last-child{margin:0}
+#экран-05 .s46-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+#экран-05 .s46-card{display:flex;flex-direction:column;position:relative;padding:17px 22px 18px;border:1px solid var(--цвет-блик);border-bottom:2px solid var(--цвет-материал-бок);border-radius:var(--радиус-карточки);background:linear-gradient(140deg,var(--цвет-блик),var(--цвет-фон) 72%);box-shadow:var(--тень)}
+#экран-05 .s46-card-top{display:flex;justify-content:space-between;align-items:center;color:var(--цвет-акцент);font-size:var(--кегль-мелкий);font-weight:500;letter-spacing:.04em;margin-bottom:7px}
+#экран-05 .s46-icon{width:24px;height:24px;flex:none}
+#экран-05 h3{margin:0 0 8px;font-size:calc(var(--кегль-текст) + 12px);font-weight:600;line-height:1.2;letter-spacing:-.035em;color:var(--цвет-акцент)}
+#экран-05 .s46-description{font-size:var(--кегль-текст);line-height:1.45;margin:0 0 14px}
+#экран-05 .s47-card-bottom{display:grid;grid-template-columns:minmax(0,1fr) 86px;gap:17px;align-items:center;margin-top:auto}
+#экран-05 .s46-short-prices{margin:0;padding:2px 0;font-size:var(--кегль-текст);line-height:1.4;border-top:1px solid color-mix(in srgb,var(--цвет-акцент) 16%,transparent);border-bottom:1px solid color-mix(in srgb,var(--цвет-акцент) 16%,transparent)}
+#экран-05 .s46-short-prices>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:8px 0}
+#экран-05 .s46-short-prices>div+div{border-top:1px solid color-mix(in srgb,var(--цвет-акцент) 10%,transparent)}
+#экран-05 dt{margin:0;min-width:0}
+#экран-05 dd{margin:0;white-space:nowrap;color:var(--цвет-акцент);font-weight:600}
+#экран-05 button{font:inherit;color:var(--цвет-акцент);cursor:pointer}
+#экран-05 button:focus-visible,#экран-05 summary:focus-visible{outline:2px solid var(--цвет-акцент);outline-offset:3px}
+#экран-05 .s47-more{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:9px;min-height:72px;width:100%;padding:10px 0;border:0;background:transparent;font-size:var(--кегль-мелкий);font-weight:600;border-radius:var(--радиус-малый)}
+#экран-05 .s47-more>svg{width:29px;height:29px}
+#экран-05 .s47-more:hover{background:color-mix(in srgb,var(--цвет-фон-2) 30%,transparent)}
+#экран-05 .s47-tooltip{visibility:hidden;opacity:0;position:absolute;z-index:4;bottom:calc(100% + 5px);right:0;width:max-content;max-width:240px;padding:9px 12px;border:1px solid var(--цвет-линия);border-radius:var(--радиус-малый);background:var(--цвет-фон);box-shadow:var(--тень-чип);font-size:var(--кегль-мелкий);font-weight:400;pointer-events:none}
+@media(any-hover: hover){#экран-05 .s47-more[data-tooltip-visible] .s47-tooltip{visibility:visible;opacity:1}}
+#экран-05 .s46-vip{margin-top:20px;padding:18px 22px;display:grid;grid-template-columns:1.65fr .8fr .9fr;gap:25px;align-items:center;border:1px solid var(--цвет-блик);border-bottom:2px solid color-mix(in srgb,var(--цвет-акцент) 12%,var(--цвет-фон-2));border-radius:var(--радиус-карточки);background:linear-gradient(115deg,color-mix(in srgb,var(--цвет-фон) 70%,var(--цвет-фон-2)),var(--цвет-фон-2));box-shadow:var(--тень)}
+#экран-05 .s46-vip h3{font-size:calc(var(--кегль-текст) + 7px);margin-bottom:6px}
+#экран-05 .s46-vip p{font-size:var(--кегль-текст);line-height:1.45;margin:0}
+#экран-05 .s46-open{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:5px 0 0;width:100%;border:0;background:transparent;font-size:var(--кегль-мелкий);font-weight:600;text-align:left}
+#экран-05 .s46-open>span{font-size:var(--кегль-лид)}
+#экран-05 .s46-open:hover{text-decoration:underline;text-underline-offset:4px}
+#экран-05 .s46-vip-price,#экран-05 .s46-vip-private{font-size:calc(var(--кегль-текст) - 1px);line-height:1.4}
+#экран-05 .s46-vip strong{display:block;font-size:calc(var(--кегль-текст) + 10px);color:var(--цвет-акцент);font-weight:600;margin:5px 0}
+#экран-05 .s46-vip small{display:block;font-size:var(--кегль-мелкий);line-height:1.45}
+#экран-05 .s46-vip-private{display:flex;align-items:start;gap:10px;border-left:1px solid color-mix(in srgb,var(--цвет-акцент) 20%,transparent);padding-left:22px}
+#экран-05 .s46-vip-private svg{margin-top:2px}
+#экран-05 .s46-dialog{position:fixed;inset:0;margin:auto;padding:0;width:min(960px,calc(100vw - 64px));max-width:none;max-height:calc(100dvh - 48px);border:1px solid var(--цвет-фон-2);border-radius:var(--радиус-плитки);background:var(--цвет-фон);color:var(--цвет-текст);box-shadow:var(--тень-глубокая);font:inherit;overflow:hidden}
+#экран-05 .s46-dialog::backdrop{background:color-mix(in srgb,var(--цвет-акцент) 48%,transparent);backdrop-filter:blur(3px)}
+#экран-05 .s46-dialog-frame{display:flex;flex-direction:column;max-height:calc(100dvh - 50px)}
+#экран-05 .s46-dialog-header{flex:none;display:flex;align-items:center;gap:20px;padding:21px 26px 20px 30px;background:linear-gradient(120deg,var(--цвет-фон),color-mix(in srgb,var(--цвет-фон) 70%,var(--цвет-фон-2)));border-bottom:1px solid var(--цвет-фон-2)}
+#экран-05 .s46-dialog-header h3{flex:1;margin:0;font-size:calc(var(--кегль-текст) + 12px)}
+#экран-05 [data-dialog-close]{display:grid;place-items:center;flex:none;width:48px;height:48px;border:1px solid var(--цвет-линия);background:var(--цвет-фон);border-radius:var(--кнопка-радиус);box-shadow:var(--тень-чип)}
+#экран-05 [data-dialog-close] svg{width:28px;height:28px}
+#экран-05 .s46-dialog-scroll{padding:25px 30px 32px;overflow:auto;overscroll-behavior:contain;overflow-anchor:none;min-height:0;font-size:calc(var(--кегль-текст) + 1px);line-height:1.6}
+#экран-05 .s46-dialog-scroll p{font-size:inherit;line-height:inherit;margin:0 0 17px}
+#экран-05 .s46-dialog-scroll h4{font-size:calc(var(--кегль-текст) + 3px);font-weight:600;color:var(--цвет-акцент);line-height:1.4;margin:25px 0 12px}
+#экран-05 .s46-group-title{display:flex;align-items:center;gap:12px;padding-top:10px}
+#экран-05 .s46-group-title .s46-icon{width:23px;height:23px}
+#экран-05 .s46-item{border-bottom:1px solid color-mix(in srgb,var(--цвет-акцент) 16%,transparent)}
+#экран-05 .s46-row{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:17px;align-items:center;padding:17px 0;position:relative}
+#экран-05 .s46-name{font-size:calc(var(--кегль-текст) + 3px);line-height:1.45}
+#экран-05 .s46-price{white-space:nowrap;font-size:calc(var(--кегль-текст) + 3px);color:var(--цвет-акцент);font-weight:600}
+#экран-05 .s46-tip-button{position:relative;isolation:isolate;display:grid;place-items:center;width:44px;height:44px;border:0;background:transparent;font-size:calc(var(--кегль-текст) - 1px);font-weight:500;padding:0;border-radius:50%}
+#экран-05 .s46-tip-button::before{content:'';position:absolute;z-index:-1;inset:10px;border:1px solid color-mix(in srgb,var(--цвет-акцент) 50%,var(--цвет-фон-2));border-radius:50%;background:transparent;pointer-events:none}
+#экран-05 .s46-tip-button:hover,#экран-05 .s46-tip-button[aria-expanded=true]{color:var(--цвет-фон)}
+#экран-05 .s46-tip-button:hover::before,#экран-05 .s46-tip-button[aria-expanded=true]::before{background:var(--цвет-акцент);border-color:var(--цвет-акцент)}
+#экран-05 .s46-tip{padding:20px 23px 5px;margin:0 0 17px;border-radius:var(--радиус);background:color-mix(in srgb,var(--цвет-фон) 65%,var(--цвет-фон-2));font-size:calc(var(--кегль-текст) + 1px);line-height:1.65}
+#экран-05 .s46-tip[hidden]{display:none}
+#экран-05 .s46-included,#экран-05 .s46-incognito{margin:21px 0;border:1px solid var(--цвет-фон-2);border-radius:var(--радиус);background:color-mix(in srgb,var(--цвет-фон) 85%,var(--цвет-фон-2));overflow:hidden}
+#экран-05 summary{cursor:pointer;list-style:none;font-size:calc(var(--кегль-текст) + 1px);font-weight:600;color:var(--цвет-акцент);padding:18px 21px;display:flex;align-items:center;gap:12px}
+#экран-05 summary::-webkit-details-marker{display:none}
+#экран-05 summary:after{content:'+';margin-left:auto;font-size:calc(var(--кегль-текст) + 7px);font-weight:400;line-height:1}
+#экран-05 details[open]>summary:after{content:'−'}
+#экран-05 details>div{padding:4px 23px 12px}
+#экран-05 .s46-checks{padding:0;margin:10px 0 20px;list-style:none}
+#экран-05 .s46-checks li{position:relative;padding-left:27px;margin:11px 0}
+#экран-05 .s46-checks li:before{content:'✓';position:absolute;left:0;color:var(--цвет-акцент);font-weight:600}
+#экран-05 .s46-incognito summary{gap:20px;align-items:start}
+#экран-05 .s46-incognito summary strong{white-space:nowrap}
+#экран-05 .s46-incognito small{display:block;font-size:var(--кегль-текст);font-weight:400;margin-top:5px;line-height:1.5}
+@media(max-width:1100px){#экран-05 .s46-wrap{width:calc(100% - 44px)}#экран-05 .s47-card-bottom{grid-template-columns:minmax(0,1fr) 76px;gap:12px}#экран-05 .s46-card{padding:17px}#экран-05 .s46-heading{grid-template-columns:.8fr 1.7fr;gap:24px}}
+@media(max-width:800px){#экран-05 .s46-vip{grid-template-columns:1.4fr 1fr;gap:18px}#экран-05 .s46-vip-copy{grid-row:span 2}#экран-05 .s46-vip-private{padding:16px 0 0;border-left:0;border-top:1px solid var(--цвет-фон-2)}}
+@media(max-width:700px){#экран-05{padding:32px 0}#экран-05 .s46-wrap{width:calc(100% - 32px)}#экран-05 .s46-heading{display:block;margin-bottom:22px;padding-bottom:20px}#экран-05 h2{font-size:var(--кегль-h2);margin-bottom:17px}#экран-05 .s46-grid{grid-template-columns:1fr;gap:19px}#экран-05 .s46-card{padding:18px}#экран-05 .s46-card-top{font-size:var(--кегль-мелкий);margin-bottom:9px}#экран-05 .s46-description{margin-bottom:13px}#экран-05 .s47-card-bottom{grid-template-columns:minmax(0,1fr) 74px;gap:12px}#экран-05 .s46-short-prices{font-size:calc(var(--кегль-текст) - 1px)}#экран-05 .s46-short-prices>div{display:block;padding:8px 0}#экран-05 dd{margin-top:3px}#экран-05 .s47-more{min-height:78px;font-size:var(--кегль-мелкий)}#экран-05 .s46-vip{display:block;padding:20px;margin-top:22px}#экран-05 .s46-vip-price{padding:16px 0;margin-top:8px;border-top:1px solid color-mix(in srgb,var(--цвет-акцент) 20%,transparent)}#экран-05 .s46-vip-private{padding-top:17px}#экран-05 .s46-dialog{width:calc(100vw - 16px);max-height:calc(100dvh - 16px);border-radius:var(--радиус-карточки)}#экран-05 .s46-dialog-frame{max-height:calc(100dvh - 18px)}#экран-05 .s46-dialog-header{padding:17px;gap:10px}#экран-05 .s46-dialog-header h3{font-size:calc(var(--кегль-текст) + 6px)}#экран-05 [data-dialog-close]{width:44px;height:44px}#экран-05 .s46-dialog-scroll{padding:21px 18px 28px;font-size:var(--кегль-текст)}#экран-05 .s46-row{grid-template-columns:minmax(0,1fr) 44px;gap:6px 8px;padding:17px 0;cursor:pointer}#экран-05 .s46-name{grid-column:1;font-size:calc(var(--кегль-текст) + 2px)}#экран-05 .s46-price{grid-column:1;font-size:calc(var(--кегль-текст) + 2px)}#экран-05 .s46-tip-button{grid-column:2;grid-row:1 / span 2}#экран-05 .s46-tip{padding:18px 17px 3px;font-size:var(--кегль-текст)}#экран-05 summary{padding:16px;font-size:var(--кегль-текст)}#экран-05 details>div{padding:0 16px 8px}#экран-05 .s46-incognito summary{gap:12px;flex-wrap:wrap}#экран-05 .s46-incognito summary>span{flex:1;min-width:140px}#экран-05 .s46-incognito summary:after{align-self:center}}
+
+/* №48: hierarchy of the short catalog. Dialog changes below affect colour only. */
+#экран-05 .s46-heading{grid-template-columns:1.04fr 1fr;gap:40px;align-items:center;margin-bottom:20px;padding-bottom:16px}
+#экран-05 .s48-heading-main h2{white-space:nowrap}
+#экран-05 .s48-autograph{font-family:var(--шрифт-рукописный);font-size:calc(var(--кегль-текст) + 17px);font-weight:500;line-height:1.03;letter-spacing:0;color:var(--цвет-акцент);margin:8px 0 0}
+#экран-05 .s48-autograph span{display:block;width:max-content;max-width:100%}
+#экран-05 .s48-autograph span+span{margin:0 0 0 68px}
+#экран-05 .s46-invitation p:first-child{font-size:var(--кегль-текст);font-weight:400;color:var(--цвет-текст)}
+#экран-05 .s46-card{--тень:0 7px 18px color-mix(in srgb,var(--цвет-акцент) 9%,transparent);box-shadow:var(--тень)}
+#экран-05 .s48-card-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:8px}
+#экран-05 .s48-card-heading h3{margin:0;min-width:0}
+#экран-05 .s48-card-heading .s46-icon{width:26px;height:26px}
+#экран-05 .s48-card-heading .s46-icon{color:var(--цвет-акцент)}
+#экран-05 .s47-card-bottom{grid-template-columns:minmax(0,1fr) 96px}
+#экран-05 .s46-short-prices dt{font-size:calc(var(--кегль-текст) - 2px);color:#000000}
+#экран-05 .s46-short-prices dd{font-size:var(--кегль-текст)}
+#экран-05 .s47-more{--тень-чип:0 3px 7px color-mix(in srgb,var(--цвет-акцент) 11%,transparent);min-height:76px;padding:8px 2px;border:1px solid var(--цвет-блик);border-bottom:2px solid var(--цвет-материал-бок);border-radius:var(--кнопка-радиус);background:linear-gradient(135deg,var(--цвет-блик),var(--цвет-фон));box-shadow:var(--тень-чип);gap:7px}
+#экран-05 .s47-more>svg{width:28px;height:28px}
+#экран-05 .s47-more:hover{background:linear-gradient(135deg,var(--цвет-блик),var(--цвет-материал-верх));transform:translateY(-1px)}
+#экран-05 .s47-more:active{transform:translateY(1px);box-shadow:none}
+#экран-05 .s46-vip-price{padding-left:22px}
+#экран-05 .s48-vip-more{display:flex;flex-direction:row;width:max-content;max-width:100%;min-height:40px;padding:5px 15px;gap:10px;margin:9px auto 0;border-bottom-color:color-mix(in srgb,var(--цвет-акцент) 18%,var(--цвет-фон-2));background:linear-gradient(135deg,color-mix(in srgb,var(--цвет-фон) 60%,var(--цвет-фон-2)),var(--цвет-фон-2))}
+#экран-05 .s48-vip-more:hover{background:linear-gradient(135deg,color-mix(in srgb,var(--цвет-фон) 75%,var(--цвет-фон-2)),var(--цвет-фон-2))}
+#экран-05 .s48-vip-more>svg{width:24px;height:24px}
+#экран-05 .s48-vip-more{min-height:44px;margin:0 auto}
+#экран-05 .s46-name,#экран-05 .s46-tip,#экран-05 .s46-incognito summary>span{color:#000000}
+#экран-05 .s46-incognito small{color:var(--цвет-текст)}
+#экран-05 .s46-vip-price>span,#экран-05 .s46-vip-private>div>span{color:#000000}
+@media(max-width:1100px) and (min-width:701px){#экран-05 .s46-heading{gap:26px}#экран-05 .s48-heading-main h2{font-size:calc(var(--кегль-текст) + 20px)}}
+@media(max-width:800px){#экран-05 .s46-vip-price{padding-left:0}}
+@media(min-width:701px) and (max-width:950px){#экран-05 .s46-heading{grid-template-columns:1fr;gap:17px}#экран-05 .s48-heading-main h2{font-size:var(--кегль-h2)}}
+@media(max-width:700px){#экран-05 .s48-heading-main h2{white-space:normal}#экран-05 .s48-autograph{font-size:calc(var(--кегль-текст) + 12px);margin:10px 0 17px}#экран-05 .s48-autograph span{width:auto}#экран-05 .s48-autograph span+span{margin-left:40px}#экран-05 .s46-short-prices dt{font-size:calc(var(--кегль-текст) - 1px)}#экран-05 .s46-short-prices dd{font-size:calc(var(--кегль-текст) - 1px)}#экран-05 .s48-card-heading{gap:12px}#экран-05 .s47-more{min-height:76px}#экран-05 .s48-vip-more{min-height:44px}}
+
+/* The mark is decorative and takes no space in the heading. */
+#экран-05 .s48-autograph{position:relative}
+#экран-05 .s49-smile{font-size:.6em;line-height:0;vertical-align:.12em}
+#экран-05 .s49-flourish{position:absolute;left:min(72%,390px);bottom:.12em;width:112px;height:12px;color:var(--цвет-тёплый);pointer-events:none}
+@media(max-width:700px){#экран-05 .s49-flourish{display:none}}

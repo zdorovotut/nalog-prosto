@@ -1,0 +1,36 @@
+/* №59: compact composition, existing materials and body sizes retained. */
+#экран-06 .r55-wrap{padding-top:26px}
+#экран-06 .r55-header{display:flex;align-items:center;justify-content:space-between;gap:30px;min-height:0;margin-bottom:20px}
+#экран-06 .r55-header>div{flex:1;min-width:0}
+#экран-06 .r55-header h2{margin-bottom:9px}
+#экран-06 .r56-signature{flex:none;margin:0 0 8px;white-space:nowrap}
+#экран-06 .r55-cards{grid-template-rows:repeat(3,minmax(112px,auto));gap:14px 24px}
+#экран-06 .r55-card{padding:15px 47px 16px 25px}
+#экран-06 .r55-card:first-child{padding:25px 34px 30px;justify-content:center}
+#экран-06 .r55-card:first-child .r55-title{margin:6px 0 16px}
+#экран-06 .r55-card:first-child .r55-title:after{margin-top:14px}
+#экран-06 .r55-context{margin-bottom:9px}
+#экран-06 .r55-result{margin-bottom:12px}
+#экран-06 .r55-card:first-child:before{content:'';width:65px;height:53px;top:17px;right:24px;background:var(--цвет-шампань);opacity:.64;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 60'%3E%3Cpath d='M31 7C15 9 5 21 5 37c0 11 5 17 13 17 7 0 12-5 12-12 0-8-5-12-12-12 0-8 5-15 15-19zM68 7C52 9 42 21 42 37c0 11 5 17 13 17 7 0 12-5 12-12 0-8-5-12-12-12 0-8 5-15 15-19z'/%3E%3C/svg%3E") center/contain no-repeat}
+#экран-06 .r55-nav{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px 0 0}
+#экран-06 .r55-nav>button{position:relative;width:44px;height:44px;font-size:26px;border:0;background:none;box-shadow:none;border-radius:50%;isolation:isolate}
+#экран-06 .r55-nav>button:before{content:'';position:absolute;inset:7px;z-index:-1;border:1px solid var(--цвет-шампань);border-radius:50%;background:linear-gradient(130deg,var(--цвет-блик),var(--цвет-фон));box-shadow:var(--тень-чип)}
+#экран-06 .r55-dots{margin:0;gap:2px}
+#экран-06 .r55-nav .r55-dot{width:44px;height:44px;padding:0;border:0;background:transparent;box-shadow:none}
+#экран-06 .r59-status{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+#экран-06 .r55-note{width:calc(100% - 40px);padding:3px 0 22px;margin:0 auto;text-align:center}
+#экран-06 .r58-front{width:430px;top:auto;bottom:-58px;left:-125px}
+@media(min-width:1673px){#экран-06 .r58-front{left:-150px}}
+@media(min-width:1201px) and (max-width:1399px){#экран-06 .r58-front{width:370px;left:-100px;bottom:-54px}}
+@media(max-width:850px){#экран-06 .r55-header{gap:16px}#экран-06 .r56-signature{font-size:30px}}
+@media(max-width:700px){
+ #экран-06 .r55-wrap{padding-top:24px}
+ #экран-06 .r55-header{display:flex;flex-direction:column;align-items:flex-start;gap:13px;margin:0 3px 19px}
+ #экран-06 .r56-signature{font-size:30px;white-space:normal;margin:0}
+ #экран-06 .r55-cards{grid-template-rows:none;gap:14px}
+ #экран-06 .r55-card{padding:20px 45px 21px 23px}
+ #экран-06 .r55-card:first-child{padding:25px 24px 28px}
+ #экран-06 .r55-card:first-child:before{width:52px;height:43px;right:19px}
+ #экран-06 .r55-nav{margin-top:12px}
+ #экран-06 .r55-note{padding:3px 0 22px}
+}

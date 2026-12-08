@@ -1,0 +1,29 @@
+/* №57 «Тёплые слова»: scene/frame follow the accepted sections 02 and 04. */
+#экран-06{position:relative;isolation:isolate;padding:0;background:var(--цвет-подложка);overflow:hidden;--кегль-кавычки:160px;--тень-бумага:inset 0 2px 3px var(--цвет-блик),inset -1px -2px 3px var(--цвет-материал-полутон),0 2px 0 color-mix(in srgb,var(--цвет-материал-бок) 65%,var(--цвет-фон)),3px 12px 19px color-mix(in srgb,var(--цвет-акцент) 18%,transparent)}
+#экран-06 .r55-wrap{position:relative;isolation:isolate;width:100%;max-width:1672px;margin:0 auto;padding:36px 0 0}
+#экран-06 .r57-scene{position:absolute;inset:0;z-index:-1;margin:0;border:0;border-radius:0;box-shadow:none;background:var(--цвет-подложка);overflow:hidden;pointer-events:none}
+#экран-06 .r57-scene img{position:absolute;left:0;bottom:0;display:block;width:100%;max-width:none;height:auto;aspect-ratio:auto;object-fit:contain;pointer-events:none;mask-image:linear-gradient(180deg,transparent 0%,black 24%,black 94%,transparent 100%);-webkit-mask-image:linear-gradient(180deg,transparent 0%,black 24%,black 94%,transparent 100%)}
+#экран-06 .r57-scene:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,var(--цвет-подложка),transparent 38%),linear-gradient(90deg,var(--цвет-подложка),transparent 2.5%,transparent 97.5%,var(--цвет-подложка))}
+#экран-06 .r55-panel{position:relative;isolation:auto;width:min(1200px,calc(100% - 112px));margin:0 auto;padding:0;background:none;border:0;border-radius:0;box-shadow:none}
+#экран-06 .r55-panel:before,#экран-06 .r55-panel:after{display:none}
+#экран-06 .r55-header{min-height:136px;margin-bottom:26px}
+#экран-06 .r56-signature{margin:8px 0 17px}
+#экран-06 .r56-signature .r57-flourish{display:block;width:150px;max-width:none;height:14px;margin:5px 0 0 auto;color:var(--цвет-тёплый);overflow:visible}
+#экран-06 .r55-cards{grid-template-columns:1.04fr 1fr;grid-template-rows:repeat(3,minmax(138px,auto));gap:20px 26px}
+#экран-06 .r55-card{position:relative;isolation:isolate;padding:19px 49px 20px 27px;border:1px solid var(--цвет-блик);border-right:2px solid color-mix(in srgb,var(--цвет-материал-бок) 65%,var(--цвет-фон));border-bottom:2px solid color-mix(in srgb,var(--цвет-материал-бок) 65%,var(--цвет-фон));border-radius:var(--радиус-карточки);background:linear-gradient(140deg,var(--цвет-блик),var(--цвет-материал-верх) 40%,var(--цвет-фон) 76%,var(--цвет-материал-полутон));box-shadow:var(--тень-бумага)}
+#экран-06 .r55-card:first-child{padding:34px 38px 36px;justify-content:center;margin-bottom:0}
+#экран-06 .r55-card:first-child:before{top:10px;right:26px;opacity:.65;font-size:var(--кегль-кавычки)}
+#экран-06 .r55-card:first-child .r55-tag{max-width:calc(100% - 80px)}
+#экран-06 .r55-card:first-child .r55-title{padding-right:44px;margin:8px 0 21px}
+#экран-06 .r55-card:first-child .r55-title:after{height:3px;width:86px;margin-top:19px}
+#экран-06 .r55-card:first-child .r55-quote{line-height:1.6}
+#экран-06 .r55-card:hover{border-top-color:var(--цвет-блик);box-shadow:var(--тень-бумага)}
+#экран-06 .r55-nav button{box-shadow:var(--тень-чип);border-bottom-width:2px}
+#экран-06 .r55-image:not(.r55-expanded){max-width:min(220px,70%)}
+#экран-06 .r55-image:not(.r55-expanded) img{width:auto;height:auto;max-height:120px;max-width:100%;aspect-ratio:auto}
+#экран-06 .r55-dots{margin-top:19px}
+#экран-06 .r55-note{width:min(1200px,calc(100% - 112px));margin:0 auto;padding:184px 9% 37px 44%;font-size:var(--кегль-текст);line-height:1.6;color:var(--цвет-отзыв-текст);text-align:left;background:none;border:0;border-radius:0;box-shadow:none}
+@media(max-width:1100px){#экран-06 .r55-panel,#экран-06 .r55-note{width:calc(100% - 64px)}#экран-06 .r55-card:first-child{padding:30px 28px 34px}#экран-06 .r55-cards{gap:18px 22px}#экран-06 .r55-note{padding-top:168px;padding-left:49%}}
+@media(max-width:850px){#экран-06 .r55-panel,#экран-06 .r55-note{width:calc(100% - 40px)}#экран-06 .r55-card{padding-left:22px}#экран-06 .r55-card:first-child{padding:28px 24px 32px}#экран-06 .r55-card:first-child .r55-title{padding-right:0}#экран-06 .r55-note{padding-top:150px}}
+@media(max-width:700px){#экран-06{--кегль-кавычки:120px;padding:0}#экран-06 .r55-wrap{width:100%;padding-top:30px}#экран-06 .r55-panel{width:calc(100% - 36px);padding:0}#экран-06 .r55-header{margin:0 3px 25px;min-height:0}#экран-06 .r56-signature{margin:9px 0 19px}#экран-06 .r56-signature .r57-flourish{width:125px;height:12px}#экран-06 .r55-cards{grid-template-columns:1fr;grid-template-rows:none;gap:19px;align-content:start}#экран-06 .r55-card{padding:24px 45px 25px 24px}#экран-06 .r55-card:first-child{padding:30px 26px 34px;margin-bottom:0}#экран-06 .r55-card:first-child:before{top:9px;right:18px}#экран-06 .r55-card:first-child .r55-tag{max-width:calc(100% - 65px)}#экран-06 .r55-card:first-child .r55-title{padding-right:0}#экран-06 .r55-note{width:calc(100% - 40px);padding:270px 0 31px;font-size:var(--кегль-текст);text-align:left}#экран-06 .r57-scene img{left:-7px;bottom:126px;width:820px;height:auto}#экран-06 .r57-scene:after{background:linear-gradient(180deg,var(--цвет-подложка),transparent calc(100% - 430px)),linear-gradient(0deg,var(--цвет-подложка) 110px,transparent 180px)}}
+@media(max-width:359px){#экран-06 .r55-panel{width:calc(100% - 30px)}#экран-06 .r55-card:first-child{padding-inline:23px}#экран-06 .r57-scene img{bottom:151px}#экран-06 .r57-scene:after{background:linear-gradient(180deg,var(--цвет-подложка),transparent calc(100% - 450px)),linear-gradient(0deg,var(--цвет-подложка) 140px,transparent 210px)}}

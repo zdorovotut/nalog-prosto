@@ -1,0 +1,45 @@
+#экран-07{padding:52px 0 42px;background:var(--цвет-фон);color:var(--цвет-текст);scroll-margin-top:80px}
+#экран-07 .m61-wrap{width:min(1200px,calc(100% - 80px));margin:auto}
+#экран-07 .m61-kicker{margin:0 0 10px;color:var(--цвет-акцент);font-size:var(--кегль-кикер);font-weight:600;letter-spacing:var(--разрядка-кикера)}
+#экран-07 h2{margin:0 0 30px;font-size:var(--кегль-h2);font-weight:500;line-height:1.15}
+#экран-07 .m61-products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+#экран-07 .m61-product{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);align-items:center;gap:22px;min-width:0;padding:24px;border:1px solid var(--цвет-блик);border-radius:var(--радиус-карточки);background:linear-gradient(130deg,var(--цвет-блик),var(--цвет-материал-верх));box-shadow:var(--тень-чип)}
+#экран-07 .m61-cover{margin:0;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;min-width:0}
+#экран-07 .m61-cover img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 8px var(--цвет-тень))}
+#экран-07 .m61-product h3{margin:0 0 12px;font-size:var(--кегль-лид);color:var(--цвет-акцент);line-height:1.35}
+#экран-07 .m61-product p{margin:0 0 18px;font-size:var(--кегль-текст);line-height:1.55}
+#экран-07 .m61-action{display:inline-flex;align-items:center;min-height:44px;padding:8px 0;color:var(--цвет-акцент);text-decoration:none;border-bottom:1px solid var(--цвет-тёплый);font-size:var(--кегль-текст);font-weight:600;line-height:1.45}
+#экран-07 .m61-videos-head{display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin:34px 0 20px}
+#экран-07 .m61-videos-head h3{margin:0;color:var(--цвет-акцент);font-size:calc(var(--кегль-лид)*1.5);font-weight:500}
+#экран-07 .m61-videos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;align-items:stretch}
+#экран-07 .m61-video{min-width:0;display:flex;flex-direction:column}
+#экран-07 .m61-thumbnail{position:relative;aspect-ratio:16/9;margin:0 0 15px;overflow:hidden;border-radius:var(--радиус-малый);background:var(--цвет-подложка);box-shadow:var(--тень-чип)}
+#экран-07 .m61-thumbnail img{display:block;width:100%;height:100%;object-fit:contain}
+#экран-07 .m61-duration{position:absolute;bottom:8px;right:9px;padding:2px 6px;border-radius:4px;background:var(--цвет-акцент);color:var(--цвет-на-акценте);font-size:var(--кегль-мелкий);font-weight:600;line-height:1.5}
+#экран-07 .m61-video h4{margin:0 0 10px;font-size:var(--кегль-текст);font-weight:600;line-height:1.45;letter-spacing:-.015em}
+#экран-07 .m61-platforms{display:flex;gap:2px;align-items:center;margin-top:auto;padding-top:4px}
+#экран-07 .m61-platform{position:relative;display:grid;place-items:center;min-width:44px;height:44px;color:var(--цвет-акцент);border-radius:var(--радиус-малый);text-decoration:none}
+#экран-07 .m61-platform svg{width:24px;height:24px;fill:currentColor}
+#экран-07 .m61-tooltip{position:absolute;bottom:100%;left:0;z-index:5;pointer-events:none;white-space:nowrap;visibility:hidden;padding:7px 10px;border-radius:var(--радиус-малый);background:var(--цвет-акцент);color:var(--цвет-на-акценте);font-size:var(--кегль-мелкий);font-weight:500;box-shadow:var(--тень-чип)}
+#экран-07 .m61-platform:focus-visible .m61-tooltip{visibility:visible}
+#экран-07 .m61-tooltip{pointer-events:auto}
+#экран-07 .m61-platform.m61-dismissed .m61-tooltip{visibility:hidden}
+@media(hover:hover){#экран-07 .m61-platform:hover{background:var(--цвет-фон-2)}#экран-07 .m61-platform:hover .m61-tooltip{visibility:visible}#экран-07 .m61-action:hover{border-bottom-color:var(--цвет-акцент)}}
+#экран-07 .m61-platform.m61-dismissed .m61-tooltip{visibility:hidden}
+#экран-07 .m61-nav{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:12px}
+#экран-07 .m61-nav button{position:relative;width:44px;height:44px;border:0;background:transparent;color:var(--цвет-акцент);padding:0;cursor:pointer;border-radius:50%}
+#экран-07 .m61-arrow:before{content:'';position:absolute;inset:7px;border:1px solid var(--цвет-шампань);border-radius:50%;background:linear-gradient(130deg,var(--цвет-блик),var(--цвет-фон));box-shadow:var(--тень-чип)}
+#экран-07 .m61-arrow svg{position:relative;width:17px;height:17px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7}
+#экран-07 .m61-dot:before{content:'';position:absolute;inset:18px;border:1px solid var(--цвет-акцент);border-radius:50%}
+#экран-07 .m61-dot[aria-current=true]:before{background:var(--цвет-акцент)}
+#экран-07 a:focus-visible,#экран-07 button:focus-visible{outline:2px solid var(--цвет-акцент);outline-offset:3px}
+#экран-07 .m61-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#экран-07 .m61-fallback{display:grid;place-items:center;text-align:center;padding:18px;font-size:var(--кегль-лид);color:var(--цвет-акцент)}
+#экран-07 .m61-cover.m61-fallback{background:var(--цвет-фон-2);border:1px solid var(--цвет-блик);border-radius:var(--радиус-малый);box-shadow:var(--тень-чип);font-size:calc(var(--кегль-лид)*1.35);font-weight:500;line-height:1.35;letter-spacing:-.035em}
+#экран-07 [data-m61-dots]{display:flex;flex-wrap:wrap;justify-content:center;min-width:0}
+#экран-07 [data-m61-dots] button{flex-shrink:0}
+@media(max-width:1099px){#экран-07 .m61-videos{grid-template-columns:repeat(2,minmax(0,1fr))}#экран-07 .m61-product{grid-template-columns:1fr;gap:14px;align-content:start}#экран-07 .m61-cover{height:160px;aspect-ratio:auto}#экран-07 .m61-product>div{display:flex;flex-direction:column;height:100%}#экран-07 .m61-action{margin-top:auto;align-self:start}}
+@media(max-width:699px){#экран-07{padding:40px 0 30px}#экран-07 .m61-wrap{width:calc(100% - 40px)}#экран-07 .m61-products{grid-template-columns:1fr;gap:20px}#экран-07 .m61-product{padding:20px;gap:18px}#экран-07 .m61-cover{height:175px}#экран-07 .m61-videos{grid-template-columns:minmax(0,1fr)}#экран-07 h2{margin-bottom:24px}#экран-07 .m61-videos-head{margin-top:30px}#экран-07 .m61-videos-head h3{font-size:var(--кегль-цифра)}#экран-07 .m61-nav{gap:0}#экран-07 .m61-nav button{width:38px;min-width:38px}#экран-07 .m61-dot:before{inset:18px 15px}}
+@media(max-width:699px){#экран-07 .m61-nav .m61-dot{width:32px;min-width:32px}#экран-07 .m61-dot:before{inset:18px 12px}}
+@media(max-width:699px){#экран-07 .m61-cover.m61-fallback{height:110px}#экран-07 .m61-videos-head h3{font-size:calc(var(--кегль-лид)*1.5)}}
+@media(max-width:699px){#экран-07 .m61-kicker{font-size:var(--кегль-текст)}}

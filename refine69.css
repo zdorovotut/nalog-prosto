@@ -1,0 +1,6 @@
+/* №69: only screen08 desktop geometry. */
+@media(min-width:1200px){
+#экран-08 .p65-crop img{width:282.3529412%;left:-176.4705882%;top:-28.2352941%}
+#экран-08 .p65-offers{width:calc(100% - 16px);justify-self:start}
+#экран-08 .p65-offer{padding:18px 21px 20px}
+}
